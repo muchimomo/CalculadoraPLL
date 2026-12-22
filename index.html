@@ -529,6 +529,31 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 .fql{margin:0 0 10px;padding-left:20px;font-size:.88rem;line-height:1.55}
 .fql li{margin:3px 0}
 #pwa-btn{margin:2px 0 12px}
+/* tabla por categorías */
+.tw{overflow-x:auto;margin:8px 0 4px;-webkit-overflow-scrolling:touch}
+table.tcat{width:100%;border-collapse:collapse;font-size:.8rem;min-width:520px}
+table.tcat th,table.tcat td{padding:7px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+table.tcat th{font-size:.72rem;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.03em;border-bottom:2px solid var(--bd)}
+table.tcat th small{font-weight:600;text-transform:none;letter-spacing:0}
+table.tcat td.n{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.tcat td:last-child{font-weight:800;color:var(--k-ne)}
+/* tabla por categorías: cabeceras y colores */
+:root{--oro:#b45309}
+:root[data-theme="dark"]{--oro:#fcd34d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--oro:#fcd34d}}
+table.tcat thead th{text-align:center;background:var(--f-br);color:var(--k-br);border-bottom:0;padding:10px 6px;vertical-align:middle;font-size:.72rem}
+table.tcat thead th.izq{text-align:left}
+table.tcat thead th:first-child{border-radius:8px 0 0 0}
+table.tcat thead th:last-child{border-radius:0 8px 0 0}
+table.tcat thead th small{display:block;margin-top:3px;font-size:.66rem;font-weight:600;color:var(--mut);text-transform:none;letter-spacing:0}
+table.tcat tbody td{padding:9px 6px}
+table.tcat tbody tr:nth-child(even) td{background:rgba(100,116,139,.07)}
+table.tcat tbody tr:hover td{background:rgba(59,130,246,.08)}
+table.tcat td.oro{color:var(--oro);font-weight:400}
+table.tcat td:last-child{font-weight:800;color:var(--tx)}
+.nw{white-space:nowrap}
+.cin{display:inline-flex;vertical-align:middle;margin-right:6px}
+table.tcat td:first-child{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -706,6 +731,12 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 <div class="card"><h2>📆 Cobro anual</h2><table><tbody id="ta"></tbody></table>
 <p class="note" id="pen" style="display:none"></p>
 <p class="note">Incluye 12 mensualidades, las pagas extra de junio y de diciembre y 2 productividades semestrales. Las 12 mensualidades usan el neto de enero: cuando cobras la productividad, la «prorrata otros» (su parte repartida en 12) sube la base de cotización y las deducciones unos 8 € al mes. Servicios extraordinarios y otros devengos se suman solo al mes que estás calculando (tributan y cotizan como el resto del bruto): no entran en las 12 mensualidades y en el total anual salen en una fila aparte. Cálculo orientativo; no sustituye a tu nómina oficial.</p></div>
+<div class="card" id="tab-cat">
+<h2>📊 Importes por categoría (mensuales, brutos)</h2>
+<p class="gnote">Sueldo base + complemento de destino, y complemento específico. Los importes del complemento específico de 2026 son los de las tablas salariales de Leganés, y los de 2027 los publicados en el BOCM del 16/12/2026, con efectos económicos desde el 01/01/2027.</p>
+<div class="tw"><table class="tcat"><thead><tr><th class="izq">Categoría</th><th>2026<br><small>sueldo base + destino</small></th><th><span class="nw">2026 + 0,5 %</span><br><small>sueldo base + destino</small></th><th><span class="nw">2027 + 4,5 %</span><br><small>sueldo base + destino</small></th><th><span class="nw">C. específico 2026</span><br><small>tablas salariales</small></th><th><span class="nw">C. específico 2027</span><br><small>BOCM</small></th></tr></thead><tbody><tr><td><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/></svg></span> Policía</td><td class="n">1.450,64 €</td><td class="n">1.457,89 €</td><td class="n">1.523,50 €</td><td class="n">1.731,66 €</td><td class="n">2.132,55 €</td></tr><tr><td><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/><path d="M9 16 L18 9 L27 16" fill="none" stroke="#d9deea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Oficial</td><td class="n">1.538,36 €</td><td class="n">1.546,05 €</td><td class="n">1.615,62 €</td><td class="n">1.962,46 €</td><td class="n">2.408,80 €</td></tr><tr><td><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/><path d="M9 18 L18 11 L27 18" fill="none" stroke="#d9deea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 11 L18 4 L27 11" fill="none" stroke="#d9deea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Subinspector/a</td><td class="n">1.928,66 €</td><td class="n">1.938,30 €</td><td class="n">2.025,53 €</td><td class="n">2.021,59 €</td><td class="n">2.727,76 €</td></tr><tr><td><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/><path d="M9 9 L18 3 L27 9" fill="none" stroke="#d9deea" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 15 L18 9 L27 15" fill="none" stroke="#d9deea" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21 L18 15 L27 21" fill="none" stroke="#d9deea" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Inspector/a</td><td class="n">2.072,90 €</td><td class="n">2.083,26 €</td><td class="n">2.177,01 €</td><td class="n">2.224,56 €</td><td class="n">3.014,32 €</td></tr><tr><td class="oro"><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/><path d="M9 16 L18 9 L27 16" fill="none" stroke="#e2b33b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Comisario/a</td><td class="n">2.428,46 €</td><td class="n">2.440,60 €</td><td class="n">2.550,43 €</td><td class="n">2.668,04 €</td><td class="n">3.299,63 €</td></tr><tr><td class="oro"><span class="cin"><svg viewBox="0 0 36 24" width="30" height="20" class="ins" aria-hidden="true"><rect x="1" y="1" width="34" height="22" rx="4" fill="#0f1b3d" stroke="#6b7aa5"/><path d="M9 11 L18 4 L27 11" fill="none" stroke="#e2b33b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 18 L18 11 L27 18" fill="none" stroke="#e2b33b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Comisario/a Principal</td><td class="n">2.474,13 €</td><td class="n">2.486,50 €</td><td class="n">2.598,39 €</td><td class="n">2.759,31 €</td><td class="n">3.986,29 €</td></tr></tbody></table></div>
+<p class="note">La subida de 2027 (+4,5 %) se aplica solo al sueldo base y al complemento de destino. El complemento específico de 2027 es el que publica el BOCM, sin subida general. Las cantidades son orientativas y se confirman con la nómina de enero de 2027.</p>
+</div>
 </section>
 <section class="pn" id="p-extras">
 <div class="card hx" id="hx">
