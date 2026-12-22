@@ -574,7 +574,7 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 <div class="a1f" style="display:none"><label>Trienio A1 paga extra</label><input id="x4" type="number" step="0.01"></div>
 <div><label>Base máxima de cotización</label><input id="bm" type="number" step="0.01" value="5340.90"></div>
 <div><label>Prorrata otros (base SS)</label><input id="po" type="number" step="0.01" value="0"></div>
-</div><p class="note">Importes de 2027 = tablas de 2026 × 1,005 (0,5 % adicional de 2026, retroactivo desde el 1/1/2026) × 1,045 (subida de 2027) = +5,02 % (RDL 37/2026).</p><p class="note">La base máxima de 2027 (5.340,90 €) es provisional hasta que se publique la oficial.</p></details>
+</div><p class="note">Sueldo base, complemento de destino y trienios de 2027 = tablas de 2026 × 1,005 (0,5 % adicional de 2026, retroactivo desde el 1/1/2026) × 1,045 (subida de 2027) = +5,02 % (RDL 37/2026).</p><p class="note">El complemento específico de 2027 es el importe publicado en el BOCM del 16 de diciembre de 2026 (importe anual ÷ 14 pagas) y no lleva la subida general: los importes nuevos de la Policía Local se fijaron con efectos del 1 de enero de 2027.</p><p class="note">La base máxima de 2027 (5.340,90 €) es provisional hasta que se publique la oficial.</p></details>
 <button type="button" class="hxb pri" id="go-cobro">Ver mi nómina →</button>
 <div style="margin-top:10px;text-align:right"><button type="button" class="tgb" id="rst" style="color:var(--mut)">Restablecer mis datos</button></div>
 <p class="note" style="margin:6px 0 0;text-align:right">«Restablecer» solo borra los datos de nómina. Tus horas extras y juicios guardados no se tocan.</p>
@@ -634,6 +634,7 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 <details class="fq"><summary>¿Cómo se calcula el IRPF?</summary><p>Se aplica el porcentaje que pongas en «IRPF» a todo el bruto, también a las pagas extra. El Ayuntamiento calcula el real según tus circunstancias personales, así que compáralo con una nómina tuya y ajusta el porcentaje si hace falta.</p></details>
 <details class="fq"><summary>¿Puedo poner un IRPF fijo en mi nómina?</summary><p>Sí. Puedes pedir a Recursos Humanos, a través de la intraweb, que te apliquen un porcentaje de IRPF fijo durante todo el año.</p><p>Ese porcentaje es una retención, es decir, un pago a cuenta de tu impuesto, y el Ayuntamiento tiene que revisarlo cuando cambia lo que se prevé que cobres en el año: por ejemplo, si te pagan más horas extras, juicios, servicios extraordinarios o productividad. Por eso Recursos Humanos va ajustando el porcentaje a lo largo de los meses. Como norma general, la retención no puede ser inferior a la que te corresponde según tus ingresos y circunstancias; sí puedes pedir una superior.</p><p>Lo que de verdad pagas de IRPF se calcula en la declaración de la renta del año siguiente: se compara con lo ya retenido y te devuelven la diferencia o tienes que ingresarla. En esta calculadora, pon el porcentaje que veas en tus nóminas.</p></details>
 <details class="fq"><summary>¿Cómo tratan las pagas extra de junio y diciembre?</summary><p>A la paga extra solo se le descuenta el IRPF, porque las cotizaciones ya van repartidas mes a mes en la base de cotización. Marca «Cobro paga extra» en «Nómina» para ver cómo sería la nómina del mes en que la cobras.</p></details>
+<details class="fq"><summary>¿Por qué el complemento específico de 2027 no sube un 5,02 %?</summary><p>Porque el Ayuntamiento ha fijado importes nuevos para los seis puestos de la Policía Local con efectos económicos desde el 1 de enero de 2027 (BOCM del 16 de diciembre de 2026). Esos importes ya son los definitivos: no se les suma además el 0,5 % de 2026 ni el 4,5 % de 2027. La calculadora usa el importe anual publicado dividido entre 14 pagas. En diciembre de 2026, que cuenta en la paga extra de junio, se mantiene el específico antiguo con el 0,5 %.</p></details>
 <details class="fq"><summary>¿Por qué el total anual tiene una fila «Servicios y otros»?</summary><p>Porque los servicios extraordinarios y otros devengos que sumas se cuentan solo en el mes que estás calculando. No entran en las 12 mensualidades, así que salen en una fila aparte.</p></details>
 <details class="fq"><summary>¿Cómo aparecen en la nómina las horas extras, los festivos y los juicios?</summary><p>Al pulsar «Sumar a la nómina del mes» se añade una línea con su nombre, por ejemplo «Horas extras (Partido del Lega)», «Festivos especiales Navidad (25 dic, tarde)» o «Asistencia a juicio (10/03/2027)». Las ves en «Este mes» y puedes quitar cualquiera con la ✕. Estas líneas no se guardan: si cierras la página, hay que volver a añadirlas. Según el convenio, se cobran en la nómina del mes siguiente.</p></details>
 <h3 class="fqh">Horas extras</h3>
@@ -731,6 +732,7 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 <p class="note" id="hx-nt"></p>
 </div>
 </section>
+
 <section class="pn" id="p-festivos">
 <div class="card" id="fs">
 <h2>🎄 Festivos Navidad</h2>
@@ -788,6 +790,7 @@ html.fs2 input[type=date],html.fs2 #jb input[type=date]{width:min(218px,58vw)}
 <p class="note">Asuntos propios: 6 días al año (art. 48 k del TREBEP) más los días adicionales por antigüedad («canosos»). Vacaciones: 22 días hábiles al año (art. 50 del TREBEP) más los días adicionales por antigüedad.</p>
 </div>
 </section>
+
 <section class="pn" id="p-jubilacion">
 <div class="card" id="jb">
 <h2>🎖️ Jubilación anticipada</h2>
@@ -877,14 +880,14 @@ var P=[[0,1,760.68],[2,6,1033.65],[7,11,1140.92],[12,16,1262.85],[17,21,1410.06]
 function prod(y){for(var i=0;i<P.length;i++){if(y<=P[i][1])return P[i]}return P[P.length-1]}
 function r2(v){return Math.round(v*100)/100}
 var T={sbx:r2(778.42*UP),v1:r2(32.96*UP),x1:r2(28.45*UP),v2:r2(22.44*UP),x2:r2(22.20*UP),v3:r2(43.54*UP),x3:r2(31.74*UP),v4:r2(53.39*UP),x4:r2(32.96*UP)};
-var C={pol:{cd:550.01,ce:1731.66,ci:400.89,sb:900.63,sbx:778.42,l:20},ofi:{cd:637.73,ce:1962.46,ci:446.34,sb:900.63,sbx:778.42,l:22},sub:{cd:729.14,ce:2021.59,ci:706.17,sb:1199.52,sbx:874.83,l:24},ins:{cd:873.38,ce:2224.56,ci:789.76,sb:1199.52,sbx:874.83,l:26},com:{cd:1041.22,ce:2668.64,ci:631.59,sb:1387.24,sbx:856.05,l:28},cpr:{cd:1086.89,ce:2759.31,ci:1226.98,sb:1387.24,sbx:856.05,l:29}};function hasA2(){return CAT==="sub"||CAT==="ins"||CAT==="com"||CAT==="cpr"}function hasA1(){return CAT==="com"||CAT==="cpr"}function curN(){return hasA1()?"n4":hasA2()?"n3":"n1"}function curX(){return hasA1()?"x4":hasA2()?"x3":"x1"}var CAT="pol",OPEN=false,EXS="j";
+var C={pol:{cd:550.01,ce:1731.66,ci:400.89,sb:900.63,sbx:778.42,l:20},ofi:{cd:637.73,ce:1962.46,ci:446.34,sb:900.63,sbx:778.42,l:22},sub:{cd:729.14,ce:2021.59,ci:706.17,sb:1199.52,sbx:874.83,l:24},ins:{cd:873.38,ce:2224.56,ci:789.76,sb:1199.52,sbx:874.83,l:26},com:{cd:1041.22,ce:2668.04,ci:631.59,sb:1387.24,sbx:856.05,l:28},cpr:{cd:1086.89,ce:2759.31,ci:1226.98,sb:1387.24,sbx:856.05,l:29}};function hasA2(){return CAT==="sub"||CAT==="ins"||CAT==="com"||CAT==="cpr"}function hasA1(){return CAT==="com"||CAT==="cpr"}function curN(){return hasA1()?"n4":hasA2()?"n3":"n1"}function curX(){return hasA1()?"x4":hasA2()?"x3":"x1"}var CAT="pol",OPEN=false,EXS="j";
 function n(i){var v=parseFloat($(i).value);return isFinite(v)?v:0}
 function pc(v){return v.toFixed(2).replace(".",",")}
 function semTri(){
  var rh=function(v){return Math.round((v+1e-9)*100)/100},v=$("fa").value,E=[],tref=0,fa=false;
  if(v){var q=v.split("-"),y0=+q[0],m0=+q[1]-1,dd0=+q[2];if(y0&&!isNaN(new Date(y0,m0,dd0).getTime())){fa=true;for(var k=1;k<=15;k++){var c=new Date(y0+3*k,m0,dd0);E.push({k:k,c:c,e:new Date(c.getFullYear(),c.getMonth()+1,1)})}E.forEach(function(t){if(t.e<=REF)tref++})}}
  var cur=curN(),ci=C[CAT].ci,f=1.005/UP,cnt={n1:n("n1"),n2:n("n2"),n3:hasA2()?n("n3"):0,n4:hasA1()?n("n4"):0};
- function tar(dic){var g=function(x){return dic?rh(x*f):x};return{sbx:g(n("sbx")),cd:g(n("cd")),ce:dic?rh((n("ce")-ci)*f):n("ce"),n1:g(n("x1")),n2:g(n("x2")),n3:g(n("x3")),n4:g(n("x4"))}}
+ function tar(dic){var g=function(x){return dic?rh(x*f):x};return{sbx:g(n("sbx")),cd:g(n("cd")),ce:dic?rh((n("ce")-ci)*1.005):n("ce"),n1:g(n("x1")),n2:g(n("x2")),n3:g(n("x3")),n4:g(n("x4"))}}
  var T26=tar(true),T27=tar(false);
  function sem(s0,dic0){var tot=0,amt={};
   for(var q=0;q<6;q++){var ms=new Date(s0.getFullYear(),s0.getMonth()+q,1),R=(q===0&&dic0)?T26:T27,t=0;
@@ -964,7 +967,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify({cat:CAT,n1:$("n1").
 function load(){try{var x=localStorage.getItem(KEY);return x?JSON.parse(x):null}catch(e){return null}}
 var REF=new Date(2027,0,1),CUT=new Date(2023,3,1);
 function applyDate(){var v=$("fa").value;if(!v){$("fn").innerHTML="";return}var q=v.split("-"),d0=new Date(+q[0],+q[1]-1,+q[2]);if(isNaN(d0.getTime())){return}var y=REF.getFullYear()-d0.getFullYear();if(REF<new Date(REF.getFullYear(),d0.getMonth(),d0.getDate())){y--}y=Math.max(0,Math.min(45,y));var ty=(d0.getMonth()===0&&d0.getDate()===1&&y>0)?y-1:y,t=Math.floor(ty/3),c2=0;for(var k=1;k<=t;k++){if(new Date(d0.getFullYear()+3*k,d0.getMonth(),d0.getDate())<CUT){c2++}}var c1=t-c2;$("ya").value=y;$("n2").value=Math.min(c2,15);$("n1").value=Math.min(c1,15);$("fn").innerHTML="<div class=\"fnb\"><span><b>"+y+" años</b> de antigüedad</span><span><b>"+t+" trienios</b> ("+c2+" C2 · "+c1+" C1)</span></div><small>Cuenta a 1 de enero de 2027. A todos los compañeros de Leganés se les aplicó el C1 desde la nómina de abril de 2023: los trienios cumplidos desde esa fecha son C1 y los anteriores, C2. Ajústalos con los botones si no coincide (también los A2 y A1, si tienes).</small>"}
-function setCat(k){CAT=k;var c=C[k];["pol","ofi","sub","ins","com","cpr"].forEach(function(z){$("b_"+z).className=k===z?"on":""});$("sb").value=r2(c.sb*UP).toFixed(2);$("sbx").value=r2(c.sbx*UP).toFixed(2);$("cd").value=r2(c.cd*UP).toFixed(2);$("ce").value=(r2(r2(c.ce*1.005)*1.045)+c.ci).toFixed(2);render()}
+function setCat(k){CAT=k;var c=C[k];["pol","ofi","sub","ins","com","cpr"].forEach(function(z){$("b_"+z).className=k===z?"on":""});$("sb").value=r2(c.sb*UP).toFixed(2);$("sbx").value=r2(c.sbx*UP).toFixed(2);$("cd").value=r2(c.cd*UP).toFixed(2);$("ce").value=r2(c.ce+c.ci).toFixed(2);render()}
 $("b_pol").addEventListener("click",function(){setCat("pol")});$("b_ofi").addEventListener("click",function(){setCat("ofi")});$("b_sub").addEventListener("click",function(){setCat("sub")});$("b_ins").addEventListener("click",function(){setCat("ins")});$("b_com").addEventListener("click",function(){setCat("com")});$("b_cpr").addEventListener("click",function(){setCat("cpr")});
 $("irs").addEventListener("input",function(){$("i0").value=parseFloat($("irs").value).toFixed(2)});
 $("i0").addEventListener("input",function(){$("irs").value=$("i0").value});
@@ -1403,5 +1406,7 @@ if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
 }
 })();
 </script>
+
+
 </body>
 </html>
